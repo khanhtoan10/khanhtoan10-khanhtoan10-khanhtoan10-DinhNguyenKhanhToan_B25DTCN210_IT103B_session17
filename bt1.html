@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+        <style>
+          body {
+            font-family: Arial;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+          }
+
+          .container {
+            width: 400px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+          }
+
+          .header {
+            background: #d8342a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px 10px 0 0;
+          }
+
+          .todo {
+            padding: 20px;
+          }
+
+          .item {
+            background: #f1e3c7;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            border-left: 5px solid orange;
+          }
+
+          .status {
+            color: gray;
+            font-style: italic;
+          }
+
+          .footer {
+            text-align: center;
+            font-size: 12px;
+            padding: 10px;
+            color: gray;
+          }
+        </style>
+      </head>
+
+      <body>
+        <div class="container">
+          <div class="header">
+            <h2>Chuẩn bị Tết Nguyên Đán</h2>
+            <p>Danh sách việc cần làm</p>
+          </div>
+
+          <div class="todo" id="todoList"></div>
+
+          <div class="footer">
+            Đã lưu vào localStorage lần đầu tiên • Refresh trang để kiểm tra
+          </div>
+        </div>
+
+        <script src="./bt1.js"></script>
+      </body>
+    </html>
+  </body>
+</html>
